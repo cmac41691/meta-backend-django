@@ -623,3 +623,19 @@ Improved my understanding of Django's separation of concerns between views, temp
 **Next step:**
 
 Review remaining Module 4 material and continue with the next Meta Back-End Developer lesson.
+
+### 2026-11-14 — Module 4: Django Template Language (DTL)
+
+**Completed:**
+- Watched *Working with Template Language*.
+- Completed *Template Language and Variable Interpolation* reading.
+- Reviewed Django template variables, tags, and filters.
+- Studied conditional tags, loops, and variable interpolation.
+- Wrote TL;DR notes to reinforce understanding.
+
+**Reflection:**
+- Improved my understanding of how Django templates display dynamic data using context dictionaries.
+- Learned how template tags control presentation logic and filters modify displayed values.
+
+**Next Step:**
+- Continue with *Dynamic Templates in Django* and *Mapping Model Objects to a Template*.
