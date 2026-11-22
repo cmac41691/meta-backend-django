@@ -639,3 +639,31 @@ Review remaining Module 4 material and continue with the next Meta Back-End Deve
 
 **Next Step:**
 - Continue with *Dynamic Templates in Django* and *Mapping Model Objects to a Template*.
+
+### 2026-11-22 — Django Dynamic Templates
+
+**Course:** Meta Back-End Developer — Django Web Framework  
+**Module:** Working with Templates  
+**Exercise:** Creating Dynamic Templates
+
+**Progress:**
+- Verified the `Menu` model and its `name` and `price` fields.
+- Used Django shell to inspect the database with `Menu.objects.all()`.
+- Added a Coffee record using `Menu.objects.create()`.
+- Confirmed the database returned the new record.
+- Tested the `/route/` endpoint in the browser.
+- Successfully rendered `Coffee : 5` using Django Template Language.
+- Inspected the generated HTML through Chrome DevTools.
+- Reviewed the exercise rubric against the local implementation.
+- Explored how ORM queries, template loops, and database performance relate.
+- Discussed limiting querysets and avoiding unnecessary database retrieval.
+
+**Key concepts reinforced:**
+
+Database → ORM → View → Context Dictionary → DTL → HTML Response
+
+**Reflection:**
+
+Successfully connected Django's ORM to a dynamic HTML template. Confirmed that database records can be displayed without hardcoding individual menu items into the template. Practiced inspecting both database queries and browser output to verify application behaviour.
+
+**Status:** Core dynamic-template functionality working. Optional Django admin test and final rubric alignment remain.
