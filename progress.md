@@ -667,3 +667,15 @@ Database → ORM → View → Context Dictionary → DTL → HTML Response
 Successfully connected Django's ORM to a dynamic HTML template. Confirmed that database records can be displayed without hardcoding individual menu items into the template. Practiced inspecting both database queries and browser output to verify application behaviour.
 
 **Status:** Core dynamic-template functionality working. Optional Django admin test and final rubric alignment remain.
+### 2026-11-24 — Django Dynamic Templates Self-Review
+
+- Completed the self-review assignment: Creating Dynamic Templates.
+- Achieved **100% on the first attempt**.
+- Reinforced understanding of context dictionaries, querysets, and conditional rendering in DTL.
+- Confirmed understanding of the relationship between Django views, database records, and dynamic templates.
+
+**Reflection:**
+
+Building and testing the dynamic template project locally helped reinforce my understanding of Django's ORM, context dictionaries, and template rendering.
+
+**Status:** Dynamic Templates section completed. Next topic: Template Inheritance.
