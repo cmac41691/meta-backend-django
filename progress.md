@@ -679,3 +679,36 @@ Successfully connected Django's ORM to a dynamic HTML template. Confirmed that d
 Building and testing the dynamic template project locally helped reinforce my understanding of Django's ORM, context dictionaries, and template rendering.
 
 **Status:** Dynamic Templates section completed. Next topic: Template Inheritance.
+
+## 2026-11-28
+
+### Module 4 - Working with Templates
+
+- Completed the Working with Template Inheritance lesson.
+- Initialized `workingtemplatesproject` locally.
+- Created and registered `myapp`.
+- Configured `STATICFILES_DIRS` using `BASE_DIR`.
+- Reinforced Python pathlib and portable path construction.
+- Developed and refined pseudocode for four function-based views.
+- Implemented Home, About, Book, and Menu views.
+- Resolved template filename reference issues.
+- Created the project-level templates directory.
+- Created base.html and four child template files.
+- Created partials/_header.html for reusable navigation.
+- Configured template discovery in settings.py.
+- Successfully passed Django system checks with zero issues.
+
+### Reflection
+
+Reinforced my understanding of Django views, template
+discovery, Python path construction, and CLI navigation.
+Applied previous knowledge from memory and refined my
+implementation through pseudocode and troubleshooting.
+
+### TODO - 2026-11-29
+
+- Configure URL routing.
+- Implement parent and child template inheritance.
+- Implement the reusable header partial.
+- Test and validate HTTP responses in the browser.
+- Continue the Working with Templates exercise. 
