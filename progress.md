@@ -711,4 +711,20 @@ implementation through pseudocode and troubleshooting.
 - Implement parent and child template inheritance.
 - Implement the reusable header partial.
 - Test and validate HTTP responses in the browser.
-- Continue the Working with Templates exercise. 
+- Continue the Working with Templates exercise.
+
+## 2026-11-29
+
+### Progress
+- Verified Git repository status and Django system configuration.
+- Identified and created the missing application-level `urls.py` within `myapp` using Git Bash.
+- Researched Django URL routing, named URL patterns, and the relationship between views and templates.
+- Developed application-level URL routing pseudocode through WIP v1.3 using Notepad.
+- Reinforced understanding of separation of concerns between project-level routing, application-level routing, views, and template discovery.
+
+### TODO — 2026-11-30
+- Review and refine URL endpoints and route names.
+- Finalize application-level routing pseudocode.
+- Translate pseudocode into Python.
+- Connect project-level and application-level URL configurations.
+- Run Django system checks and verify template rendering. 
