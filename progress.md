@@ -847,3 +847,31 @@ implementation through pseudocode and troubleshooting.
   template relationships.
 - Template rendering verification remains pending.
 
+## 2026-12-13
+
+### Progress
+- Refined index.html through multiple pseudocode iterations.
+- Implemented Django template inheritance using base.html.
+- Separated parent and child template responsibilities.
+- Integrated the reusable _header.html partial into base.html.
+- Implemented DTL content blocks.
+- Successfully rendered the home page.
+- Verified rendered HTML using Chrome DevTools.
+- Confirmed HTTP 200 response with 551 bytes of content.
+- Identified a static image HTTP 404 for future troubleshooting.
+
+### Concepts Reinforced
+- Django Template Language (DTL)
+- Template inheritance
+- Parent and child templates
+- Include tags and reusable partials
+- Content block overriding
+- Server-side rendering (SSR)
+- Runtime verification
+
+### Next Session - 2026-12-14
+- Begin Step 9 of the rubric.
+- Replicate template inheritance for About, Menu, and Book.
+- Review Step 10 implementation.
+- Complete Step 11 using the HTML main element.
+- Verify navigation and troubleshoot static content.
