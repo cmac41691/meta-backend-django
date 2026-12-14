@@ -875,3 +875,17 @@ implementation through pseudocode and troubleshooting.
 - Review Step 10 implementation.
 - Complete Step 11 using the HTML main element.
 - Verify navigation and troubleshoot static content.
+
+### 2026-12-14
+
+- Continued Step 9 of the Working Templates exercise.
+- Drafted and refined about.html from v1.0 to v1.1.
+- Implemented Django template inheritance.
+- Verified shared navigation and page-specific content.
+- Inspected generated HTML using browser page source.
+- Confirmed GET /about/ returned HTTP 200 (577 bytes).
+- Identified existing static asset 404 issue.
+
+Next:
+- Implement book.html and menu.html.
+- Continue remaining rubric requirements.
