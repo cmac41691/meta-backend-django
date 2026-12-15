@@ -889,3 +889,25 @@ implementation through pseudocode and troubleshooting.
 Next:
 - Implement book.html and menu.html.
 - Continue remaining rubric requirements.
+
+## 2026-12-15 — Django Template Inheritance (Step 9)
+
+### Completed
+- Activated the virtual environment using a relative directory path.
+- Resolved a virtual environment path navigation issue.
+- Executed `py manage.py check` with no issues identified.
+- Created and refined the `menu.html` WIP from v1.0 to v1.1.
+- Corrected the parent template reference to `base.html`.
+- Implemented template inheritance in VS Code.
+- Verified the `/menu/` endpoint with an HTTP 200 response.
+- Inspected the rendered HTML using Chrome DevTools.
+- Confirmed shared navigation and page-specific content rendering.
+
+### Key Takeaway
+Child templates inherit the shared structure from `base.html` while providing their own page-specific content through the DTL content block.
+
+### Next Steps
+- Implement template inheritance for `book.html`.
+- Complete Step 9 of the exercise rubric.
+- Address the unresolved static logo HTTP 404 response.
+- Continue final template verification.
