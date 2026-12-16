@@ -911,3 +911,24 @@ Child templates inherit the shared structure from `base.html` while providing th
 - Complete Step 9 of the exercise rubric.
 - Address the unresolved static logo HTTP 404 response.
 - Continue final template verification.
+
+## 2026-12-16
+
+### Working with Templates - Step 9
+
+- Drafted and refined book.html (WIP v1.2).
+- Implemented template inheritance using base.html.
+- Added page-specific Booking content.
+- Successfully activated the virtual environment.
+- Ran Django system checks with zero issues.
+- Verified GET /book/ returned HTTP 200.
+- Inspected rendered HTML using Chrome DevTools.
+- Confirmed shared navigation and content block rendering.
+- Completed Step 9 of the rubric.
+
+### Next Steps
+
+- Review Step 10: Template partial inclusion.
+- Review Step 11: Content block placement.
+- Perform final verification of all routes.
+- Investigate outstanding static logo issue.
