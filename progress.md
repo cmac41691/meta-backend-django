@@ -932,3 +932,17 @@ Child templates inherit the shared structure from `base.html` while providing th
 - Review Step 11: Content block placement.
 - Perform final verification of all routes.
 - Investigate outstanding static logo issue.
+
+## 2026-12-19 — Working with Templates (Completed)
+
+- Completed the Working with Templates exercise.
+- Configured and verified static image assets within `myapp/static/img/`.
+- Used Django's `findstatic` command to verify static asset discovery.
+- Successfully implemented template inheritance using `base.html` and the reusable `_header.html` partial.
+- Verified named URL resolution and navigation between Home, About, Book and Menu.
+- Inspected rendered HTML using Chrome Developer Tools.
+- Corrected page-specific content in `index.html`.
+- Performed final runtime testing and confirmed HTTP 200 responses across all four application routes.
+- Reinforced understanding of Django's request-response lifecycle, template inheritance and static asset delivery.
+
+**Result:** Successfully implemented and verified a functional Django application with reusable templates and shared navigation. 
