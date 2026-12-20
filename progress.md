@@ -945,4 +945,19 @@ Child templates inherit the shared structure from `base.html` while providing th
 - Performed final runtime testing and confirmed HTTP 200 responses across all four application routes.
 - Reinforced understanding of Django's request-response lifecycle, template inheritance and static asset delivery.
 
-**Result:** Successfully implemented and verified a functional Django application with reusable templates and shared navigation. 
+**Result:** Successfully implemented and verified a functional Django application with reusable templates and shared navigation.
+
+### 2026-12-20
+
+- Reviewed Meta's official Working with Templates solution.
+- Compared my implementation against the official solution.
+- Identified differences in static file organization and HTML structure.
+- Confirmed architectural similarities in template inheritance,
+  partial templates, named URL resolution, and views.
+- Completed Self-review: Working with Templates.
+  - Attempt 1: 66.66%
+  - Attempt 2: 100%
+- Completed Knowledge check: Working with Templates.
+  - Attempt 1: 60%
+  - Attempt 2: 100%
+- Completed the Working with Templates subsection.
