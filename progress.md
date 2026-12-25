@@ -961,3 +961,13 @@ Child templates inherit the shared structure from `base.html` while providing th
   - Attempt 1: 60%
   - Attempt 2: 100%
 - Completed the Working with Templates subsection.
+
+## 2026-12-25
+
+- Completed the Module 4 Templates graded assessment.
+- Achieved a passing grade of 90%.
+- Consolidated handwritten debugging and testing notes.
+- Documented Django generic class-based views.
+- Reinforced connections between SQL, CRUD and Django ORM.
+- Documented the backend request pipeline.
+- Prepared for the Django restaurant final project.
