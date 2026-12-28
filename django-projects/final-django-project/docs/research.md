@@ -669,3 +669,194 @@ and pseudocode.md before implementation begins.
 - Architecture planning: Pending.
 - Pseudocode development: Pending.
 - Implementation: Pending.
+
+## Starter Project Investigation — 2026-12-28
+### Investigation Objective
+
+Investigate the supplied Little Lemon starter project to identify existing backend components, configuration settings, architectural dependencies, and remaining implementation requirements before developing Python and DTL pseudocode.
+
+### 1. Project Structure
+
+The supplied project contains an existing Django project named `littlelemon` and an application named `restaurant`.
+
+The starter project provides:
+
+- Project-level configuration.
+- Application-level configuration.
+- Existing models, views, and forms.
+- URL routing configurations.
+- HTML templates and reusable partials.
+- Static assets, including CSS and images.
+- Database migration infrastructure.
+
+### 2. Project Configuration — settings.py
+
+The existing configuration was reviewed to establish the application's operating environment.
+
+**Technical findings:**
+
+- The `restaurant` application is registered within `INSTALLED_APPS`.
+- SQLite is configured as the default database engine.
+- The database file is identified as `db.sqlite3`.
+- Django's template engine is configured.
+- Application-level template discovery is enabled through `APP_DIRS`.
+- The `restaurant/templates` directory is explicitly configured.
+- Static asset configuration is already supplied.
+- Development debugging is enabled.
+- The default primary key type is `BigAutoField`.
+
+The existing configuration provides a foundation for further backend implementation.
+
+### 3. Project-Level URL Configuration — littlelemon/urls.py
+
+The project-level URL configuration contains two primary routing responsibilities:
+
+- Routing administrative requests to Django's administration interface.
+- Delegating application requests to `restaurant.urls` through an empty URL path prefix.
+
+This demonstrates separation between project-level and application-level routing responsibilities.
+
+### 4. Application-Level URL Configuration — restaurant/urls.py
+
+The existing application URL configuration contains the following routes:
+
+| URL | View | Named URL |
+|---|---|---|
+| `/` | `home` | `home` |
+| `/about/` | `about` | `about` |
+| `/book/` | `book` | `book` |
+
+Additional URL configurations are required to support menu functionality and individual menu item retrieval.
+
+### 5. Application Logic — views.py
+
+The starter project contains three existing function-based views:
+
+- `home()` — renders the home page.
+- `about()` — renders the about page.
+- `book()` — processes booking form requests and renders the booking page.
+
+The booking view demonstrates:
+
+- HTTP request method evaluation.
+- POST data processing.
+- Form validation.
+- Database persistence.
+- Context dictionary construction.
+- Template rendering.
+
+Additional views are required to support menu-related functionality.
+
+### 6. Database Models — models.py
+
+The existing `Booking` model contains the following fields:
+
+| Attribute | Field Type | Constraint |
+|---|---|---|
+| `first_name` | CharField | Maximum length: 200 |
+| `last_name` | CharField | Maximum length: 200 |
+| `guest_number` | IntegerField | Integer value |
+| `comment` | CharField | Maximum length: 1000 |
+
+The model implements a string representation that returns the customer's first and last names.
+
+The `Menu` model has not yet been implemented.
+
+Further implementation will require model definition, migration generation, and database migration execution.
+
+### 7. Form Processing — forms.py
+
+The existing `BookingForm` inherits from Django's `ModelForm`.
+
+Technical findings:
+
+- The form is associated with the `Booking` model.
+- All model fields are included through the form's metadata configuration.
+- The booking view uses the form to process and validate submitted data.
+- Valid submissions are persisted through Django's ORM.
+
+This demonstrates integration between views, forms, models, and database storage.
+
+### 8. Administration — admin.py
+
+The supplied administration module imports Django's administrative functionality.
+
+Model registration remains an implementation requirement for the Menu model.
+
+The administration interface will provide a mechanism for managing menu records.
+
+### 9. Templates and Reusable Partials
+
+The following existing templates were identified:
+
+- `base.html`
+- `index.html`
+- `about.html`
+- `book.html`
+- `partials/_header.html`
+- `partials/_footer.html`
+
+The header partial already contains static image loading and named URL references for navigation.
+
+The footer partial is currently empty.
+
+Additional menu templates and footer content are required by the assessment.
+
+### 10. Static Assets
+
+The starter project contains supplied static resources, including:
+
+- CSS stylesheets.
+- Restaurant images.
+- Menu item images.
+- Header and footer logos.
+- Favicon.
+
+These resources provide the existing presentation assets required for template integration.
+
+### 11. Architectural Dependencies
+
+The investigation identified the following relationships:
+
+- Project URL configuration delegates requests to application URL configuration.
+- Application URL configuration connects requests to views.
+- Views interact with forms and models where required.
+- Models communicate with the database through Django's ORM.
+- Views provide context data to templates.
+- Templates use reusable partials and static assets.
+
+A potential routing dependency was identified within the header partial: the named `menu` URL is referenced before its corresponding route has been implemented.
+
+This may result in a `NoReverseMatch` exception during template rendering until the required URL configuration is completed.
+
+### 12. Remaining Implementation Requirements
+
+- Define the Menu model.
+- Register the Menu model with Django administration.
+- Generate and apply database migrations.
+- Implement menu collection retrieval.
+- Implement individual menu item retrieval.
+- Configure remaining URL patterns.
+- Develop dynamic menu templates.
+- Implement the footer partial.
+- Integrate existing static assets.
+- Perform debugging, testing, and functional verification.
+
+### Investigation Status
+
+- Starter project structure: Reviewed.
+- Existing configuration: Reviewed.
+- Python backend components: Reviewed.
+- Templates and static assets: Identified.
+- Implementation requirements: Identified.
+- Runtime verification: Pending.
+- Architecture planning: Pending.
+- Python pseudocode: Pending.
+- DTL pseudocode: Pending.
+- Implementation: Pending.
+
+### Conclusion
+
+The starter project investigation established a technical understanding of the supplied application and identified the components requiring further development.
+
+These findings will support architecture planning and pseudocode development before implementation begins.

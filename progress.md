@@ -1008,4 +1008,57 @@ Child templates inherit the shared structure from `base.html` while providing th
 
 ### Reflection
 
-Previous Django implementations provide a reusable technical foundation for the final assessment. The research phase supports a structured development approach that prioritizes understanding, architectural clarity, and incremental implementation.  
+Previous Django implementations provide a reusable technical foundation for the final assessment. The research phase supports a structured development approach that prioritizes understanding, architectural clarity, and incremental implementation.
+
+## 2026-12-28 — Final Django Project: Starter Project Investigation
+
+### Objective
+
+Investigate the supplied Little Lemon Django starter project and establish a technical understanding of its existing architecture before beginning pseudocode development and implementation.
+
+### Completed
+
+- Reviewed the final assessment instructions and rubric.
+- Examined the supplied project and application directory structure.
+- Reviewed the existing `settings.py` configuration.
+- Investigated project-level and application-level URL configurations.
+- Reviewed existing views, models, forms, and administration components.
+- Examined HTML templates, reusable partials, and static assets.
+- Created local reference copies of supplied Python components for further analysis.
+- Identified existing functionality and remaining implementation requirements.
+- Identified a potential `NoReverseMatch` exception associated with the missing named menu URL.
+- Documented technical findings in `docs/research.md`.
+
+### Technical Understanding
+
+- Project-level and application-level URL delegation.
+- Relationships between views, models, forms, and templates.
+- Database configuration and Django ORM integration.
+- Template inheritance and reusable partials.
+- Named URL resolution and static asset integration.
+- Existing application dependencies and implementation requirements.
+
+### Current Status
+
+- Initial research: Completed.
+- Starter project investigation: Completed.
+- Technical documentation: Completed.
+- Runtime verification: Pending.
+- Architecture planning: Pending.
+- Python pseudocode: Pending.
+- DTL pseudocode: Pending.
+- Implementation: Pending.
+- Testing and debugging: Pending.
+
+### Next Steps
+
+- Perform baseline runtime verification.
+- Begin documenting the application architecture in `docs/architecture.md`.
+- Map the request-response lifecycle and database interactions.
+- Develop Python and DTL pseudocode based on the assessment requirements.
+
+### Reflection
+
+Investigating the supplied starter project before implementation established a clearer understanding of the existing application and its architectural dependencies.
+
+This approach reinforces the importance of codebase familiarization, requirements analysis, and technical documentation when working with an existing backend application. The findings will provide a foundation for architecture planning, pseudocode development, and incremental implementation.
